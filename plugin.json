@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vicevox",
+  "version": "0.1.0",
+  "description": "Social media management for AI agents. Your agent posts, replies to comments and DMs, likes and follows, and remembers each person, from your own accounts, in your voice, on 43 platforms.",
+  "author": {
+    "name": "ViceVox",
+    "email": "contact@vicevox.com",
+    "url": "https://vicevox.com"
+  },
+  "homepage": "https://vicevox.com/docs/mcp",
+  "repository": "https://github.com/zhom/vicevox-mcp",
+  "license": "MIT",
+  "keywords": ["social media", "comments", "direct messages", "likes", "follows", "posting", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ViceVox",
+        "shortDescription": "Social media for AI agents",
+        "longDescription": "ViceVox is social media management for AI agents. Your agent posts, replies to comments and DMs, likes and follows, and remembers each person, from your own accounts, in your voice, on 43 platforms. Every action is a tool, and every tool has a title and read-only and destructive hints. You connect your social accounts in ViceVox once, and the agent signs in with OAuth. Paid (7-day trial): USD 29 to 399 a month.",
+        "developerName": "ViceVox",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://vicevox.com",
+        "privacyPolicyURL": "https://vicevox.com/legal/privacy",
+        "termsOfServiceURL": "https://vicevox.com/legal/terms",
+        "defaultPrompt": [
+          "List my ViceVox accounts and read the latest 10 notifications on LinkedIn.",
+          "Draft replies to the questions in my latest X notifications.",
+          "Plan one LinkedIn post a day next week as drafts, and submit them for review."
+        ],
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vicevox/vicevox",
+  "title": "ViceVox",
+  "description": "Your AI posts, answers comments and DMs, likes and follows from your own accounts on 43 platforms.",
+  "version": "0.1.0",
+  "websiteUrl": "https://vicevox.com/docs/mcp",
+  "icons": [
+    {
+      "src": "https://vicevox.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.vicevox.com/mcp"
+    }
+  ]
+}

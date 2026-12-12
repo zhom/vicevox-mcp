@@ -1,0 +1,16 @@
+{
+  "name": "vicevox",
+  "owner": {
+    "name": "ViceVox",
+    "email": "contact@vicevox.com",
+    "url": "https://vicevox.com"
+  },
+  "description": "The ViceVox plugin: social media management for AI agents.",
+  "plugins": [
+    {
+      "name": "vicevox",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "vicevox",
+  "interface": {
+    "displayName": "ViceVox"
+  },
+  "plugins": [
+    {
+      "name": "vicevox",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

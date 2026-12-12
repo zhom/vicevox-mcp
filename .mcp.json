@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vicevox": {
+      "type": "http",
+      "url": "https://mcp.vicevox.com/mcp"
+    }
+  }
+}

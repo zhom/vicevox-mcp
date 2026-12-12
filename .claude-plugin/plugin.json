@@ -1,0 +1,19 @@
+{
+  "name": "vicevox",
+  "displayName": "ViceVox",
+  "version": "0.1.0",
+  "description": "Social media management for AI agents. Your agent posts, replies to comments and DMs, likes and follows, and remembers each person, from your own accounts, in your voice, on 43 platforms.",
+  "author": {
+    "name": "ViceVox",
+    "email": "contact@vicevox.com",
+    "url": "https://vicevox.com"
+  },
+  "homepage": "https://vicevox.com/docs/mcp",
+  "repository": "https://github.com/zhom/vicevox-mcp",
+  "license": "MIT",
+  "keywords": ["social media", "comments", "direct messages", "likes", "follows", "posting", "mcp"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://vicevox.com/docs/mcp",
+  "privacyPolicyUrl": "https://vicevox.com/legal/privacy",
+  "termsOfServiceUrl": "https://vicevox.com/legal/terms"
+}

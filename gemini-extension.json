@@ -1,0 +1,14 @@
+{
+  "name": "vicevox",
+  "version": "0.1.0",
+  "description": "Social media management for AI agents. Your agent posts, replies to comments and DMs, likes and follows, and remembers each person, from your own accounts, in your voice, on 43 platforms.",
+  "mcpServers": {
+    "vicevox": {
+      "type": "http",
+      "url": "https://mcp.vicevox.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
