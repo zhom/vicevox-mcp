@@ -101,6 +101,15 @@ Streamable HTTP, then select Add Server. Or add it to `cline_mcp_settings.json`:
 { "mcpServers": { "vicevox": { "type": "streamableHttp", "url": "https://mcp.vicevox.com/mcp" } } }
 ```
 
+### Kiro
+
+[Add to Kiro](https://kiro.dev/launch/mcp/add?name=vicevox&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.vicevox.com%2Fmcp%22%7D),
+or add the server to `~/.kiro/settings/mcp.json`:
+
+```json
+{ "mcpServers": { "vicevox": { "url": "https://mcp.vicevox.com/mcp" } } }
+```
+
 ### Any MCP client
 
 Add a remote server with streamable HTTP and the URL `https://mcp.vicevox.com/mcp`. Most clients
