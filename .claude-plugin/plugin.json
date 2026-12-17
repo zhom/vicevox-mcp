@@ -11,9 +11,18 @@
   "homepage": "https://vicevox.com/docs/mcp",
   "repository": "https://github.com/zhom/vicevox-mcp",
   "license": "MIT",
-  "keywords": ["social media", "comments", "direct messages", "likes", "follows", "posting", "mcp"],
+  "keywords": [
+    "social media",
+    "comments",
+    "direct messages",
+    "likes",
+    "follows",
+    "posting",
+    "mcp"
+  ],
   "icon": "./assets/logo.png",
   "documentationUrl": "https://vicevox.com/docs/mcp",
   "privacyPolicyUrl": "https://vicevox.com/legal/privacy",
-  "termsOfServiceUrl": "https://vicevox.com/legal/terms"
+  "termsOfServiceUrl": "https://vicevox.com/legal/terms",
+  "supportUrl": "https://vicevox.com/support"
 }

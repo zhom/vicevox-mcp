@@ -23,5 +23,6 @@
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://vicevox.com/docs/mcp",
   "privacyPolicyUrl": "https://vicevox.com/legal/privacy",
-  "termsOfServiceUrl": "https://vicevox.com/legal/terms"
+  "termsOfServiceUrl": "https://vicevox.com/legal/terms",
+  "supportUrl": "https://vicevox.com/support"
 }
