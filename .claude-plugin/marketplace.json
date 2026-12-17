@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "vicevox",
-      "source": "./",
+      "source": "./claude",
       "category": "productivity"
     }
   ]
